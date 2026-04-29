@@ -1,0 +1,25 @@
+C:\Users\otavio\Documents\My Web Sites\WebSite1\projeto PAM\projeto PAM\bin\Debug\net10.0\projeto PAM.exe
+C:\Users\otavio\Documents\My Web Sites\WebSite1\projeto PAM\projeto PAM\bin\Debug\net10.0\projeto PAM.deps.json
+C:\Users\otavio\Documents\My Web Sites\WebSite1\projeto PAM\projeto PAM\bin\Debug\net10.0\projeto PAM.runtimeconfig.json
+C:\Users\otavio\Documents\My Web Sites\WebSite1\projeto PAM\projeto PAM\bin\Debug\net10.0\projeto PAM.dll
+C:\Users\otavio\Documents\My Web Sites\WebSite1\projeto PAM\projeto PAM\bin\Debug\net10.0\projeto PAM.pdb
+C:\Users\otavio\Documents\My Web Sites\WebSite1\projeto PAM\projeto PAM\obj\Debug\net10.0\projeto PAM.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\otavio\Documents\My Web Sites\WebSite1\projeto PAM\projeto PAM\obj\Debug\net10.0\projeto PAM.AssemblyInfoInputs.cache
+C:\Users\otavio\Documents\My Web Sites\WebSite1\projeto PAM\projeto PAM\obj\Debug\net10.0\projeto PAM.AssemblyInfo.cs
+C:\Users\otavio\Documents\My Web Sites\WebSite1\projeto PAM\projeto PAM\obj\Debug\net10.0\projeto PAM.csproj.CoreCompileInputs.cache
+C:\Users\otavio\Documents\My Web Sites\WebSite1\projeto PAM\projeto PAM\obj\Debug\net10.0\projeto PAM.dll
+C:\Users\otavio\Documents\My Web Sites\WebSite1\projeto PAM\projeto PAM\obj\Debug\net10.0\refint\projeto PAM.dll
+C:\Users\otavio\Documents\My Web Sites\WebSite1\projeto PAM\projeto PAM\obj\Debug\net10.0\projeto PAM.pdb
+C:\Users\otavio\Documents\My Web Sites\WebSite1\projeto PAM\projeto PAM\obj\Debug\net10.0\projeto PAM.genruntimeconfig.cache
+C:\Users\otavio\Documents\My Web Sites\WebSite1\projeto PAM\projeto PAM\obj\Debug\net10.0\ref\projeto PAM.dll
+C:\Users\otavio\Documents\My Web Sites\WebSite1\projeto PAM\projeto PAM\bin\Debug\net10.0\System.Data.SqlClient.dll
+C:\Users\otavio\Documents\My Web Sites\WebSite1\projeto PAM\projeto PAM\bin\Debug\net10.0\runtimes\win-arm64\native\sni.dll
+C:\Users\otavio\Documents\My Web Sites\WebSite1\projeto PAM\projeto PAM\bin\Debug\net10.0\runtimes\win-x64\native\sni.dll
+C:\Users\otavio\Documents\My Web Sites\WebSite1\projeto PAM\projeto PAM\bin\Debug\net10.0\runtimes\win-x86\native\sni.dll
+C:\Users\otavio\Documents\My Web Sites\WebSite1\projeto PAM\projeto PAM\bin\Debug\net10.0\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\otavio\Documents\My Web Sites\WebSite1\projeto PAM\projeto PAM\bin\Debug\net10.0\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\otavio\Documents\My Web Sites\WebSite1\projeto PAM\projeto PAM\obj\Debug\net10.0\projeto PAM.csproj.AssemblyReference.cache
+C:\Users\otavio\Documents\My Web Sites\WebSite1\projeto PAM\projeto PAM\obj\Debug\net10.0\projeto .4C9AF18C.Up2Date
+C:\Users\otavio\Documents\My Web Sites\WebSite1\projeto PAM\projeto PAM\bin\Debug\net10.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\otavio\Documents\My Web Sites\WebSite1\projeto PAM\projeto PAM\bin\Debug\net10.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\otavio\Documents\My Web Sites\WebSite1\projeto PAM\projeto PAM\bin\Debug\net10.0\MySqlConnector.dll
